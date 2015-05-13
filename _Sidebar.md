@@ -11,7 +11,6 @@
 
 ### 使用方法
 - [使い方](https://github.com/SpriteStudio/SsMergeTool/wiki/home#procedure)
-- [便利機能](https://github.com/SpriteStudio/SsMergeTool/wiki/home#function)
 
 ### [ご注意](https://github.com/SpriteStudio/SsMergeTool/wiki/home#note)
 
