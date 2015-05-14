@@ -18,6 +18,13 @@ SpriteStudio5で作成したアニメーションに含まれる画像ファイ�
 １つのテクスチャに統合する事ができます。  
 ![統合後](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen2.png)  
 [大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen2.png)  
+
+複数のプロジェクトのテクスチャを統合する事ができます。    
+![統合前](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen3.png)  
+[大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen3.png)  
+統合後はssaeとssceをコピーしてプロジェクトに追加する事でプロジェクトを統合する事ができます。  
+![統合後](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen4.png)  
+[大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen4.png)  
   
 - 免責事項  
 本ソフトウェアはベータ版であり、動作検証、評価を目的として配布しているため、何らかの不具合が含まれている可能性があることをご了承いただいた上で、ご利用いただきますようお願い致します。  
