@@ -12,6 +12,7 @@ SpriteStudio5で作成したアニメーションに含まれる画像ファイ�
 １プロジェクト内のテクスチャを統合や複数のプロジェクトで使われているテクスチャを統合する事が出来ます。
 同じシーンで使用するアニメーションのテクスチャを統合する事で、ドローコールを減らす事が出来ます。
 
+- １つのプロジェクト内でテクスチャを統合する場合のイメージ  
 複数のテクスチャを使用しているアニメーションを  
 ![統合前](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen1.png)  
 [大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen1.png)  
@@ -19,7 +20,8 @@ SpriteStudio5で作成したアニメーションに含まれる画像ファイ�
 ![統合後](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen2.png)  
 [大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen2.png)  
 
-複数のプロジェクトのテクスチャを統合する事ができます。    
+- 複数のプロジェクトのテクスチャを統合する場合のイメージ  
+それぞれのプロジェクトのテクスチャを１つに統合する事ができます。    
 ![統合前](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen3.png)  
 [大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen3.png)  
 統合後はssaeとssceをコピーしてプロジェクトに追加する事でプロジェクトを統合する事ができます。  
