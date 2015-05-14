@@ -15,6 +15,11 @@ SpriteStudio5で作成したアニメーションに含まれる画像ファイ�
 - 免責事項  
 本ソフトウェアはベータ版であり、動作検証、評価を目的として配布しているため、何らかの不具合が含まれている可能性があることをご了承いただいた上で、ご利用いただきますようお願い致します。  
 予期しない不具合を含んでいる可能性がありますので、事前にデータのバックアップを取得するなど、ユーザー様の責任においてご利用ください。 ベータ版を利用することで発生したユーザー様の損害については、ウェブテクノロジは一切の責任を負いません。
+![統合前](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen1.png)  
+[大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen1.png)  
+![統合後](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen2.png)  
+[大きく表示](https://github.com/SpriteStudio/SsMergeTool/wiki/gamen2.png)  
+
 
 ## <a name="acquisition">取得方法
 - リポジトリの Tools フォルダの下の SsMergeToolce.zip が実行ファイルのアーカイブです。  
